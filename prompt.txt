@@ -1,0 +1,40 @@
+You are a senior game developer and teacher. Help me create a browser-based “Super Mario Bros”-style platformer using Kaboom.js. Assume I am a beginner and I want the code to be readable, commented, and easy to modify.
+Goal: Generate a complete working starter project that I can run locally.
+Requirements
+1.	Use Kaboom.js (latest stable) and modern JavaScript.
+2.	Project must run locally using Vite (recommended) OR any simple dev server setup.
+o	Provide exact terminal commands to create the project, install dependencies, and run it.
+3.	Include a full file structure and provide the full contents of every file required:
+o	index.html
+o	src/main.js (or equivalent)
+o	any config files needed (package.json, vite.config.js, etc.)
+4.	Implement a simple platformer prototype with:
+o	A player character (rectangle placeholder is fine)
+o	Left/right movement (arrow keys + A/D)
+o	Jump (space + up arrow) with gravity
+o	Platforms (ground + a few floating platforms)
+o	Coins collectible with score
+o	One simple enemy that moves back and forth
+o	Player dies on touching enemy and the level restarts
+o	A “goal” flag that ends the level and shows “You Win”
+o	Camera follows the player
+o	A HUD showing score and instructions
+5.	The code must be beginner-friendly:
+o	Add comments explaining key concepts: scenes, gravity, collisions, components, update loop
+o	Use clear variable names
+6.	Add small quality-of-life features:
+o	Press R to restart level
+o	Respawn at start after death
+o	Basic sound placeholders (optional, can be skipped if it complicates)
+7.	Use ONLY placeholder shapes for now (rectangles/circles) so I don’t need image assets yet.
+8.	At the end, include a short section explaining:
+o	How to add sprites later
+o	Where to add more levels
+o	3 small “next steps” I can try
+Output format
+•	First show the terminal commands to set up and run the project.
+•	Then show the full file tree.
+•	Then show each file with its full contents in code blocks.
+•	No missing steps. This should work if I follow it exactly.
+If anything is ambiguous, make a reasonable choice and explain it briefly.
+
